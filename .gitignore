@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+config.json
+credentials*.json
+coverage/
+.DS_Store

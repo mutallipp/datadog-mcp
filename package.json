@@ -1,0 +1,22 @@
+{
+  "name": "datadog-mcp-server",
+  "version": "1.0.0",
+  "description": "Read-only Datadog MCP server for logs, APM spans and metric timeseries",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "datadog-mcp-server": "./src/index.js"
+  },
+  "files": ["src", "README.md"],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "zod": "^4.6.7"
+  }
+}
